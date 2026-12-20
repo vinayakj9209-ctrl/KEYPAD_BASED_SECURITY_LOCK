@@ -1,0 +1,44 @@
+PROJECT DESCRIPTION
+
+Project Title: Keypad Based Security Lock Using Arduino
+
+1. Introduction
+
+The Keypad Based Security Lock is an Arduino-based electronic security system designed to provide password-controlled door access. It uses a 4×4 matrix keypad to enter a password and a servo motor to lock and unlock the door.
+
+2. Objective
+
+To develop a simple and low-cost electronic security system using Arduino and password authentication.
+
+3. Components Required
+
+- Arduino UNO
+- 4×4 Matrix Keypad
+- Servo Motor
+- Breadboard
+- Jumper Wires
+
+4. Working Principle
+
+The user enters a password using the 4×4 keypad. Arduino checks the entered password with the stored password (1234).
+
+- If the password is correct, the servo motor rotates to 90 degrees and unlocks the door.
+- If the password is incorrect, access is denied and the door remains locked.
+- After 5 seconds, the servo motor returns to its original position and locks the door again.
+- The # key is used to submit the password, and the * key is used to clear it.
+
+5. Software Used
+
+- Tinkercad Circuits
+- Arduino IDE (Arduino C/C++)
+
+6. Applications
+
+- Home security systems
+- Electronic door locks
+- Locker security
+- Password-based access control
+
+7. Conclusion
+
+This project demonstrates how Arduino, a keypad, and a servo motor can be combined to create a basic password-based security system. It provides practical knowledge of embedded systems, programming, and electronic circuit simulation.
